@@ -1,0 +1,266 @@
+<!DOCTYPE html><html lang="zh-CN"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>星火铸梦 · 思想沙龙</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&amp;family=Ma+Shan+Zheng&amp;family=Noto+Sans+SC:wght@300;400;500;600&amp;family=Noto+Serif+SC:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: "Noto Sans SC", -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: #081214;
+      color: #EFEAE0;
+    }
+    .font-serif-sc { font-family: "Noto Serif SC", serif; }
+    .font-editorial { font-family: "Cormorant Garamond", "Noto Serif SC", serif; }
+    .font-calligraphy { font-family: "Ma Shan Zheng", "Noto Serif SC", serif; }
+    .teal-hero {
+      background:
+        radial-gradient(ellipse 90% 70% at 50% 34%, rgba(36, 84, 88, 0.55) 0%, rgba(16, 41, 45, 0.32) 48%, transparent 76%),
+        linear-gradient(180deg, #122C30 0%, #0C1D20 55%, #081214 100%);
+    }
+    .teal-plaque {
+      background:
+        radial-gradient(circle at 50% 0%, rgba(212, 180, 131, 0.12), transparent 65%),
+        linear-gradient(170deg, rgba(18, 43, 47, 0.88) 0%, rgba(10, 24, 27, 0.94) 100%);
+      box-shadow: inset 0 1px 0 rgba(212, 180, 131, 0.18), 0 20px 48px rgba(0, 0, 0, 0.45);
+    }
+    .fade-hairline {
+      height: 1px;
+      background: linear-gradient(90deg, transparent 0%, rgba(212, 180, 131, 0.5) 50%, transparent 100%);
+    }
+  </style>
+</head>
+<body class="min-h-[884px] bg-[#081214] antialiased selection:bg-[#1B4246] selection:text-[#EFEAE0]" data-stitch-vh="min-h-[884px]===min-h-screen">
+  <main class="mx-auto min-h-[884px] w-full max-w-[430px] overflow-hidden bg-[#0A1719] shadow-[0_32px_120px_rgba(0,0,0,0.85)]" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- 顶栏 -->
+    <header class="sticky top-0 z-40 flex h-14 items-center justify-between border-b border-[#D4B483]/15 bg-[#0A1719]/90 px-5 backdrop-blur-md">
+      <a href="#top" class="inline-flex items-center gap-2.5 text-[#EFEAE0] transition hover:text-white">
+        <img src="../assets/brand-mark.png" alt="星火铸梦徽标" class="size-6 shrink-0 object-contain brightness-[1.18] contrast-[1.08]">
+        <span class="font-serif-sc text-[13px] font-medium tracking-[0.24em]">星火铸梦</span>
+      </a>
+      <button type="button" onclick="openSalonBooking()" class="inline-flex h-8 items-center gap-1.5 border border-[#D4B483]/35 bg-[#122B2F]/85 px-3.5 text-[11px] tracking-[0.2em] text-[#EFEAE0] transition hover:border-[#D4B483]/70 hover:bg-[#18383D]">
+        <span>约席</span>
+      </button>
+    </header>
+
+    <!-- 1. Hero 玄青松烟主视觉 -->
+    <section id="top" class="teal-hero relative flex min-h-[620px] flex-col justify-between overflow-hidden px-6 pb-10 pt-10 text-center">
+      <img src="../assets/salon-hall.jpg" alt="星火铸梦观澜沙龙厅" class="pointer-events-none absolute inset-0 h-full w-full object-cover object-center opacity-22 mix-blend-luminosity">
+      <div class="pointer-events-none absolute inset-0 bg-[linear-gradient(180deg,rgba(8,18,20,0.68)_0%,rgba(8,18,20,0.72)_45%,rgba(8,18,20,0.92)_80%,#0A1719_100%)]"></div>
+
+      <!-- 顶部微距标 -->
+      <div class="relative z-10 flex items-center justify-center gap-3">
+        <span class="h-px w-6 bg-[#D4B483]/50"></span>
+        <p class="font-editorial text-[10px] uppercase tracking-[0.32em] text-[#D4B483]">INTIMATE SALON · VOL. 18</p>
+        <span class="h-px w-6 bg-[#D4B483]/50"></span>
+      </div>
+
+      <!-- 居中主视觉标题 -->
+      <div class="relative z-10 my-auto py-10">
+        <h1 class="font-serif-sc text-[40px] font-medium leading-tight tracking-[0.18em] text-[#EFEAE0]">
+          围炉共话
+        </h1>
+        <p class="mt-3 text-[13px] font-light tracking-[0.16em] text-[#EFEAE0]">
+          AI 时代的组织重塑与决策
+        </p>
+
+        <div class="fade-hairline mx-auto my-7 w-44"></div>
+
+        <p class="text-[12px] tracking-[0.18em] text-[#E6CFA8]">
+          2026.09.26 · 周六 15:00 · 观澜沙龙厅
+        </p>
+      </div>
+
+      <!-- 底部席位信息牌 -->
+      <div class="teal-plaque relative z-10 border border-[#D4B483]/30 px-5 py-4">
+        <div class="flex items-center justify-between gap-4 text-left">
+          <div>
+            <p class="text-[10px] tracking-[0.22em] text-[#D4B483]">小规模闭门对谈 · 含手冲茶歇</p>
+            <p class="font-serif-sc mt-1 text-[16px] tracking-[0.12em] text-[#EFEAE0]">余 4 席 <span class="text-[12px] font-light text-[#B8CAC8]">/ 共 12 席</span></p>
+          </div>
+          <button type="button" onclick="openSalonBooking()" class="shrink-0 border border-[#D4B483]/55 bg-[#1B4246] px-4 py-2 font-serif-sc text-[12px] tracking-[0.2em] text-[#EFEAE0] transition hover:bg-[#235459]">
+            预约席位
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. 本期对谈人 -->
+    <section class="border-t border-[#D4B483]/12 bg-[#0D1E21] px-6 py-12 text-[#EFEAE0]">
+      <div class="text-center">
+        <p class="font-editorial text-[10px] uppercase tracking-[0.32em] text-[#D4B483]">DIALOGUE HOSTS</p>
+        <h2 class="font-serif-sc mt-1.5 text-[21px] font-medium tracking-[0.16em]">本期 · 对谈人</h2>
+      </div>
+
+      <div class="mt-7 grid grid-cols-2 gap-3.5">
+        <div class="border border-[#D4B483]/22 bg-[#091517]/85 p-4 text-center">
+          <p class="font-editorial text-[9px] uppercase tracking-[0.24em] text-[#D4B483]">KEYNOTE</p>
+          <h3 class="font-serif-sc mt-1.5 text-[18px] tracking-[0.14em] text-[#EFEAE0]">林致远</h3>
+          <p class="mt-1 text-[11px] text-[#A8BEBC]">产业研究学者</p>
+          <div class="fade-hairline mx-auto my-3 w-16"></div>
+          <p class="text-[11.5px] font-light leading-[1.75] text-[#C8D8D6]">
+            30 家标杆企业智能体落地实战观察
+          </p>
+        </div>
+
+        <div class="border border-[#D4B483]/22 bg-[#091517]/85 p-4 text-center">
+          <p class="font-editorial text-[9px] uppercase tracking-[0.24em] text-[#D4B483]">MODERATOR</p>
+          <h3 class="font-serif-sc mt-1.5 text-[18px] tracking-[0.14em] text-[#EFEAE0]">陈默</h3>
+          <p class="mt-1 text-[11px] text-[#A8BEBC]">星火铸梦主理人</p>
+          <div class="fade-hairline mx-auto my-3 w-16"></div>
+          <p class="text-[11.5px] font-light leading-[1.75] text-[#C8D8D6]">
+            圆桌对谈主持与跨界真实困惑串联
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. 沙龙节奏与空间 -->
+    <section class="border-t border-[#D4B483]/12 bg-[#0A1719] px-6 py-12 text-[#EFEAE0]">
+      <div class="text-center">
+        <p class="font-editorial text-[10px] uppercase tracking-[0.32em] text-[#D4B483]">SALON FLOW</p>
+        <h2 class="font-serif-sc mt-1.5 text-[21px] font-medium tracking-[0.16em]">半日 · 沙龙节奏</h2>
+      </div>
+
+      <div class="mt-7 grid grid-cols-2 gap-3.5">
+        <figure class="relative h-[230px] overflow-hidden border border-[#D4B483]/18 bg-[#0E2124]">
+          <img src="../assets/bamboo-entry.jpg" alt="沙龙签到门厅" class="h-full w-full object-cover object-center brightness-[0.86] contrast-[1.06]">
+          <div class="absolute inset-0 bg-gradient-to-t from-[#081214]/95 via-[#081214]/25 to-transparent"></div>
+          <figcaption class="absolute inset-x-3 bottom-3.5 text-center">
+            <p class="font-editorial text-[10px] tracking-[0.22em] text-[#D4B483]">14:40</p>
+            <p class="font-serif-sc mt-0.5 text-[13px] tracking-[0.14em] text-[#EFEAE0]">签到 · 破冰茶歇</p>
+          </figcaption>
+        </figure>
+
+        <figure class="relative h-[230px] overflow-hidden border border-[#D4B483]/18 bg-[#0E2124]">
+          <img src="../assets/venue-corridor.jpg" alt="观澜厅通道" class="h-full w-full object-cover object-center brightness-[0.84] contrast-[1.06]">
+          <div class="absolute inset-0 bg-gradient-to-t from-[#081214]/95 via-[#081214]/25 to-transparent"></div>
+          <figcaption class="absolute inset-x-3 bottom-3.5 text-center">
+            <p class="font-editorial text-[10px] tracking-[0.22em] text-[#D4B483]">15:00 – 17:30</p>
+            <p class="font-serif-sc mt-0.5 text-[13px] tracking-[0.14em] text-[#EFEAE0]">领谈 · 围炉共话</p>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 4. 主理人邀约 & 预约 -->
+    <section class="border-t border-[#D4B483]/12 bg-[#0D1E21] px-6 py-12 text-center text-[#EFEAE0]">
+      <p class="mx-auto max-w-[330px] text-balance text-[13.5px] font-light leading-[2.05] tracking-[0.08em] text-[#D5E2E0]">
+        刻意将席位控制在十二人以内，不追逐喧闹掌声，只愿每位同道都能畅所欲言、满载而归。
+      </p>
+
+      <div class="mt-7 flex items-center justify-center gap-4">
+        <div class="flex items-baseline gap-2">
+          <span class="font-calligraphy text-[26px] leading-none tracking-[0.12em] text-[#EFEAE0]">陈默</span>
+          <span class="font-serif-sc text-[11px] tracking-[0.2em] text-[#D4B483]">敬邀</span>
+        </div>
+        <img src="../assets/host-seal.png" alt="星火印章" class="h-12 w-12 shrink-0 rounded-sm object-cover brightness-[0.9] contrast-[1.15] mix-blend-lighten">
+      </div>
+
+      <div class="mt-9 grid grid-cols-3 divide-x divide-[#D4B483]/16 border-y border-[#D4B483]/18 py-4">
+        <button type="button" onclick="showInfo(&#39;contact&#39;)" class="group flex flex-col items-center justify-center gap-2 px-2 text-[#D5E2E0] transition hover:text-[#EFEAE0]">
+          <span class="flex size-9 items-center justify-center rounded-full border border-[#D4B483]/30 bg-[#0A1719] transition group-hover:border-[#D4B483]/65">
+            <svg aria-hidden="true" class="size-3.5 text-[#D4B483]" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92Z"></path></svg>
+          </span>
+          <span class="font-serif-sc text-[11px] tracking-[0.16em]">联系主办</span>
+        </button>
+        <button type="button" onclick="showInfo(&#39;location&#39;)" class="group flex flex-col items-center justify-center gap-2 px-2 text-[#D5E2E0] transition hover:text-[#EFEAE0]">
+          <span class="flex size-9 items-center justify-center rounded-full border border-[#D4B483]/30 bg-[#0A1719] transition group-hover:border-[#D4B483]/65">
+            <svg aria-hidden="true" class="size-3.5 text-[#D4B483]" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6-5.686-6-10a6 6 0 1 1 12 0c0 4.314-6 10-6 10Z"></path><circle cx="12" cy="11" r="2"></circle></svg>
+          </span>
+          <span class="font-serif-sc text-[11px] tracking-[0.16em]">沙龙地点</span>
+        </button>
+        <button type="button" onclick="showToast(&#39;沙龙活动链接已复制，可邀同行好友报名&#39;)" class="group flex flex-col items-center justify-center gap-2 px-2 text-[#D5E2E0] transition hover:text-[#EFEAE0]">
+          <span class="flex size-9 items-center justify-center rounded-full border border-[#D4B483]/30 bg-[#0A1719] transition group-hover:border-[#D4B483]/65">
+            <svg aria-hidden="true" class="size-3.5 text-[#D4B483]" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><circle cx="18" cy="5" r="2.5"></circle><circle cx="6" cy="12" r="2.5"></circle><circle cx="18" cy="19" r="2.5"></circle><path d="m8.3 10.8 7.4-4.6M8.3 13.2l7.4 4.6"></path></svg>
+          </span>
+          <span class="font-serif-sc text-[11px] tracking-[0.16em]">邀友同行</span>
+        </button>
+      </div>
+
+      <button type="button" onclick="openSalonBooking()" class="relative mt-7 flex h-13 w-full items-center justify-center gap-3 border border-[#D4B483]/50 bg-gradient-to-b from-[#1D464A] to-[#122D30] py-3.5 text-[#EFEAE0] shadow-[inset_0_1px_0_rgba(212,180,131,0.22),0_12px_28px_rgba(0,0,0,0.45)] transition hover:from-[#235459] hover:to-[#16363A]">
+        <span class="pointer-events-none absolute inset-1 border border-[#D4B483]/20"></span>
+        <span class="h-px w-5 bg-[#D4B483]/65"></span>
+        <span class="font-serif-sc text-[13px] font-medium tracking-[0.24em]">预约本期沙龙席位</span>
+        <span class="h-px w-5 bg-[#D4B483]/65"></span>
+      </button>
+    </section>
+
+    <footer class="border-t border-[#D4B483]/10 bg-[#071012] px-6 py-9 text-center text-[#EFEAE0]">
+      <img src="../assets/brand-wordmark.png" alt="星火铸梦" class="mx-auto h-7 w-auto object-contain opacity-95">
+      <p class="font-serif-sc mt-2 text-[11px] tracking-[0.3em] text-[#D4B483]">思想沙龙</p>
+    </footer>
+  </main>
+
+  <div id="modal" class="fixed inset-0 z-50 hidden items-end justify-center bg-black/75 backdrop-blur-sm">
+    <div class="w-full max-w-[430px] border-t border-[#D4B483]/28 bg-[#0D1E21] p-6 text-[#EFEAE0]">
+      <div class="flex items-center justify-between border-b border-[#D4B483]/15 pb-3">
+        <h4 id="modalTitle" class="font-serif-sc text-[16px] tracking-[0.14em]"></h4>
+        <button type="button" onclick="closeModal()" class="text-[12px] tracking-[0.14em] text-[#A8BEBC] hover:text-white">关闭</button>
+      </div>
+      <div id="modalBody" class="pt-4"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="pointer-events-none fixed bottom-7 left-1/2 z-50 -translate-x-1/2 translate-y-4 border border-[#D4B483]/40 bg-[#0D1E21]/95 px-4 py-2 text-[11px] tracking-[0.14em] text-[#EFEAE0] opacity-0 transition duration-200"></div>
+
+  <script>
+    let toastTimer;
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.remove('opacity-0', 'translate-y-4');
+      el.classList.add('opacity-100', 'translate-y-0');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        el.classList.add('opacity-0', 'translate-y-4');
+        el.classList.remove('opacity-100', 'translate-y-0');
+      }, 2400);
+    }
+
+    function openSalonBooking() {
+      document.getElementById('modalTitle').textContent = '预约沙龙席位（限 12 席）';
+      document.getElementById('modalBody').innerHTML = `
+        <form onsubmit="submitSalon(event)" class="space-y-3 text-[12px]">
+          <div class="grid grid-cols-2 gap-2.5">
+            <div><label class="block text-[#A8BEBC] mb-1">您的姓名</label><input type="text" required placeholder="如：周明" class="w-full border border-[#D4B483]/25 bg-[#081214] px-3 py-2 text-[#EFEAE0] outline-none focus:border-[#D4B483]" /></div>
+            <div><label class="block text-[#A8BEBC] mb-1">所在行业 / 机构</label><input type="text" required placeholder="如：智能制造" class="w-full border border-[#D4B483]/25 bg-[#081214] px-3 py-2 text-[#EFEAE0] outline-none focus:border-[#D4B483]" /></div>
+          </div>
+          <div><label class="block text-[#A8BEBC] mb-1">最希望交流的一个问题</label><input type="text" placeholder="选填，便于主持人在对谈中串联" class="w-full border border-[#D4B483]/25 bg-[#081214] px-3 py-2 text-[#EFEAE0] outline-none focus:border-[#D4B483]" /></div>
+          <button type="submit" class="mt-2 h-11 w-full border border-[#D4B483]/50 bg-gradient-to-b from-[#1D464A] to-[#122D30] font-serif-sc text-[13px] tracking-[0.2em] text-[#EFEAE0] hover:from-[#235459] hover:to-[#16363A]">确认锁定席位</button>
+        </form>`;
+      document.getElementById('modal').classList.remove('hidden');
+      document.getElementById('modal').classList.add('flex');
+    }
+
+    function submitSalon(e) {
+      e.preventDefault();
+      closeModal();
+      showToast('沙龙席位已锁定，入场函稍后发送至您手机');
+    }
+
+    function showInfo(type) {
+      const t = document.getElementById('modalTitle');
+      const b = document.getElementById('modalBody');
+      if (type === 'contact') {
+        t.textContent = '联系沙龙主办方';
+        b.innerHTML = '<div class="space-y-1.5 text-[13px] leading-[1.9] text-[#D5E2E0]"><p>主理人：陈默（星火铸梦）</p><p>礼宾专线：138-0013-0922</p><p class="text-[12px] text-[#A8BEBC]">如有话题建议或同行席位咨询，欢迎随时联系。</p></div>';
+      } else {
+        t.textContent = '观澜沙龙厅 · 位置指引';
+        b.innerHTML = '<div class="space-y-1.5 text-[13px] leading-[1.9] text-[#D5E2E0]"><p>地址：星火铸梦 · 观澜沙龙厅</p><p>时间：2026年9月26日（周六）15:00</p><p class="text-[12px] text-[#A8BEBC]">建议提前 20 分钟抵达签到，享用茶歇并热身交流。</p></div>';
+      }
+      document.getElementById('modal').classList.remove('hidden');
+      document.getElementById('modal').classList.add('flex');
+    }
+
+    function closeModal() {
+      document.getElementById('modal').classList.add('hidden');
+      document.getElementById('modal').classList.remove('flex');
+    }
+  </script>
+
+
+</body></html>

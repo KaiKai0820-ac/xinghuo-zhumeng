@@ -1,0 +1,265 @@
+<!DOCTYPE html><html lang="zh-CN"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>星火铸梦 · 闭门议事</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&amp;family=Ma+Shan+Zheng&amp;family=Noto+Sans+SC:wght@300;400;500;600&amp;family=Noto+Serif+SC:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: "Noto Sans SC", -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: #070C14;
+      color: #EFECE6;
+    }
+    .font-serif-sc { font-family: "Noto Serif SC", serif; }
+    .font-editorial { font-family: "Cormorant Garamond", "Noto Serif SC", serif; }
+    .font-calligraphy { font-family: "Ma Shan Zheng", "Noto Serif SC", serif; }
+    .navy-hero {
+      background:
+        radial-gradient(ellipse 90% 70% at 50% 32%, rgba(34, 56, 94, 0.55) 0%, rgba(16, 28, 48, 0.35) 50%, transparent 78%),
+        linear-gradient(180deg, #101B2E 0%, #0B1321 56%, #070C14 100%);
+    }
+    .navy-plaque {
+      background:
+        radial-gradient(circle at 50% 0%, rgba(212, 180, 117, 0.12), transparent 65%),
+        linear-gradient(170deg, rgba(18, 30, 51, 0.9) 0%, rgba(10, 17, 29, 0.95) 100%);
+      box-shadow: inset 0 1px 0 rgba(212, 180, 117, 0.2), 0 20px 48px rgba(0, 0, 0, 0.45);
+    }
+    .fade-hairline {
+      height: 1px;
+      background: linear-gradient(90deg, transparent 0%, rgba(212, 180, 117, 0.5) 50%, transparent 100%);
+    }
+  </style>
+</head>
+<body class="min-h-[884px] bg-[#070C14] antialiased selection:bg-[#1A2B49] selection:text-[#EFECE6]" data-stitch-vh="min-h-[884px]===min-h-screen">
+  <main class="mx-auto min-h-[884px] w-full max-w-[430px] overflow-hidden bg-[#0A111D] shadow-[0_32px_120px_rgba(0,0,0,0.85)]" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- 顶栏 -->
+    <header class="sticky top-0 z-40 flex h-14 items-center justify-between border-b border-[#D4B475]/15 bg-[#0A111D]/90 px-5 backdrop-blur-md">
+      <a href="#top" class="inline-flex items-center gap-2.5 text-[#EFECE6] transition hover:text-white">
+        <img src="../assets/brand-mark.png" alt="星火铸梦徽标" class="size-6 shrink-0 object-contain brightness-[1.18] contrast-[1.08]">
+        <span class="font-serif-sc text-[13px] font-medium tracking-[0.24em]">星火铸梦</span>
+      </a>
+      <button type="button" onclick="openRsvp()" class="inline-flex h-8 items-center gap-1.5 border border-[#D4B475]/35 bg-[#121D32]/85 px-3.5 text-[11px] tracking-[0.2em] text-[#EFECE6] transition hover:border-[#D4B475]/70 hover:bg-[#192845]">
+        <span>回执</span>
+      </button>
+    </header>
+
+    <!-- 1. Hero 藏青鎏金主视觉 -->
+    <section id="top" class="navy-hero relative flex min-h-[620px] flex-col justify-between overflow-hidden px-6 pb-10 pt-10 text-center">
+      <img src="../assets/roundtable-hall.jpg" alt="星火铸梦闭门议事圆桌厅" class="pointer-events-none absolute inset-0 h-full w-full object-cover object-center opacity-22 mix-blend-luminosity">
+      <div class="pointer-events-none absolute inset-0 bg-[linear-gradient(180deg,rgba(7,12,20,0.68)_0%,rgba(7,12,20,0.72)_45%,rgba(7,12,20,0.92)_80%,#0A111D_100%)]"></div>
+
+      <div class="relative z-10 flex items-center justify-center gap-3">
+        <span class="h-px w-6 bg-[#D4B475]/50"></span>
+        <p class="font-editorial text-[10px] uppercase tracking-[0.32em] text-[#D4B475]">EXECUTIVE ROUNDTABLE · NO. 0925</p>
+        <span class="h-px w-6 bg-[#D4B475]/50"></span>
+      </div>
+
+      <div class="relative z-10 my-auto py-10">
+        <h1 class="font-serif-sc text-[40px] font-medium leading-tight tracking-[0.18em] text-[#EFECE6]">
+          闭门策论
+        </h1>
+        <p class="mt-3 text-[13px] font-light tracking-[0.16em] text-[#EFECE6]">
+          聚焦关键命题，半日深谈定方向
+        </p>
+
+        <div class="fade-hairline mx-auto my-7 w-44"></div>
+
+        <p class="text-[12px] tracking-[0.18em] text-[#E6CFA0]">
+          2026.09.25 · 周五 09:30 · 星宴轩
+        </p>
+      </div>
+
+      <!-- 底部议事铭牌 -->
+      <div class="navy-plaque relative z-10 border border-[#D4B475]/32 px-5 py-4">
+        <div class="flex items-center justify-between gap-4 text-left">
+          <div>
+            <p class="text-[10px] tracking-[0.22em] text-[#D4B475]">限席 8 位 · 凭函入场</p>
+            <p class="font-calligraphy mt-1 text-[26px] leading-none tracking-[0.18em] text-[#EFECE6]">星宴轩</p>
+          </div>
+          <button type="button" onclick="openRsvp()" class="shrink-0 border border-[#D4B475]/55 bg-[#162540] px-4 py-2 font-serif-sc text-[12px] tracking-[0.2em] text-[#EFECE6] transition hover:bg-[#1E3256]">
+            提交回执
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. 议事程表 -->
+    <section class="border-t border-[#D4B475]/12 bg-[#0D1626] px-6 py-12 text-[#EFECE6]">
+      <div class="text-center">
+        <p class="font-editorial text-[10px] uppercase tracking-[0.32em] text-[#D4B475]">MEETING AGENDA</p>
+        <h2 class="font-serif-sc mt-1.5 text-[21px] font-medium tracking-[0.16em]">议事程表 · 150 分钟</h2>
+      </div>
+
+      <div class="mt-7 divide-y divide-[#D4B475]/14 border border-[#D4B475]/22 bg-[#080E18]/85">
+        <div class="p-4">
+          <div class="flex items-center justify-between text-[10px] tracking-[0.22em] text-[#D4B475]">
+            <span>09:30 – 10:15</span>
+            <span>第一程</span>
+          </div>
+          <h3 class="font-serif-sc mt-1.5 text-[15px] tracking-[0.12em] text-[#EFECE6]">破题定调 · 年度核心目标校准</h3>
+          <p class="mt-1 text-[11.5px] font-light leading-[1.75] text-[#C5CCD9]">复盘三季度关键数据，明确四季度资源倾斜方向。</p>
+        </div>
+
+        <div class="p-4">
+          <div class="flex items-center justify-between text-[10px] tracking-[0.22em] text-[#D4B475]">
+            <span>10:15 – 11:20</span>
+            <span>第二程</span>
+          </div>
+          <h3 class="font-serif-sc mt-1.5 text-[15px] tracking-[0.12em] text-[#EFECE6]">深度研判 · 重点项目攻坚推演</h3>
+          <p class="mt-1 text-[11.5px] font-light leading-[1.75] text-[#C5CCD9]">各业务负责人依次陈述瓶颈与破局方案，圆桌质询。</p>
+        </div>
+
+        <div class="p-4">
+          <div class="flex items-center justify-between text-[10px] tracking-[0.22em] text-[#D4B475]">
+            <span>11:20 – 12:00</span>
+            <span>第三程</span>
+          </div>
+          <h3 class="font-serif-sc mt-1.5 text-[15px] tracking-[0.12em] text-[#EFECE6]">共识落地 · 责任清单与节点确认</h3>
+          <p class="mt-1 text-[11.5px] font-light leading-[1.75] text-[#C5CCD9]">形成书面纪要与里程碑排期，会后移步茶叙简餐。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. 空间保障 -->
+    <section class="grid min-h-[380px] grid-cols-[44%_56%] border-t border-[#D4B475]/12 bg-[#0A111D] text-[#EFECE6]">
+      <div class="relative overflow-hidden">
+        <img src="../assets/venue-corridor.jpg" alt="星宴轩独立长廊入口" class="h-full w-full object-cover object-center brightness-[0.84] contrast-[1.06]">
+        <div class="absolute inset-0 bg-gradient-to-r from-transparent via-transparent to-[#0A111D]/92"></div>
+      </div>
+      <div class="flex flex-col justify-between px-6 py-10">
+        <div>
+          <span class="block h-px w-7 bg-[#D4B475]/70"></span>
+          <p class="font-editorial mt-5 text-[10px] uppercase tracking-[0.32em] text-[#D4B475]">CONFIDENTIALITY</p>
+          <h2 class="font-serif-sc mt-2 text-[21px] font-medium tracking-[0.14em] text-[#EFECE6]">静谧独立</h2>
+          <p class="mt-4 text-[12px] font-light leading-[1.95] text-[#C5CCD9]">
+            独立门户隔绝干扰，配备高速专线、无线投屏与茶点服务，专为战略闭门会打造。
+          </p>
+        </div>
+        <div class="border-t border-[#D4B475]/16 pt-4">
+          <p class="font-editorial text-[9px] uppercase tracking-[0.26em] text-[#D4B475]">PRIVATE BOARDROOM</p>
+          <p class="mt-1 text-[11px] tracking-[0.14em] text-[#C5CCD9]">专人会务 · 全程保密</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. 召集人寄语 & 参会回执 -->
+    <section class="border-t border-[#D4B475]/12 bg-[#0D1626] px-6 py-12 text-center text-[#EFECE6]">
+      <p class="mx-auto max-w-[330px] text-balance text-[13.5px] font-light leading-[2.05] tracking-[0.08em] text-[#D7DCE6]">
+        请各位提前审阅会前简报，携真实问题与可执行方案入席。盼此次闭门深谈，能帮我们把关键之事一次看清、一次定妥。
+      </p>
+
+      <div class="mt-7 flex items-center justify-center gap-4">
+        <div class="flex items-baseline gap-2">
+          <span class="font-calligraphy text-[26px] leading-none tracking-[0.12em] text-[#EFECE6]">陈默</span>
+          <span class="font-serif-sc text-[11px] tracking-[0.2em] text-[#D4B475]">召集</span>
+        </div>
+        <img src="../assets/host-seal.png" alt="星火印章" class="h-12 w-12 shrink-0 rounded-sm object-cover brightness-[0.9] contrast-[1.15] mix-blend-lighten">
+      </div>
+
+      <div class="mt-9 grid grid-cols-3 divide-x divide-[#D4B475]/16 border-y border-[#D4B475]/18 py-4">
+        <button type="button" onclick="showInfo(&#39;contact&#39;)" class="group flex flex-col items-center justify-center gap-2 px-2 text-[#D7DCE6] transition hover:text-[#EFECE6]">
+          <span class="flex size-9 items-center justify-center rounded-full border border-[#D4B475]/30 bg-[#0A111D] transition group-hover:border-[#D4B475]/65">
+            <svg aria-hidden="true" class="size-3.5 text-[#D4B475]" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92Z"></path></svg>
+          </span>
+          <span class="font-serif-sc text-[11px] tracking-[0.16em]">会务专线</span>
+        </button>
+        <button type="button" onclick="showInfo(&#39;location&#39;)" class="group flex flex-col items-center justify-center gap-2 px-2 text-[#D7DCE6] transition hover:text-[#EFECE6]">
+          <span class="flex size-9 items-center justify-center rounded-full border border-[#D4B475]/30 bg-[#0A111D] transition group-hover:border-[#D4B475]/65">
+            <svg aria-hidden="true" class="size-3.5 text-[#D4B475]" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6-5.686-6-10a6 6 0 1 1 12 0c0 4.314-6 10-6 10Z"></path><circle cx="12" cy="11" r="2"></circle></svg>
+          </span>
+          <span class="font-serif-sc text-[11px] tracking-[0.16em]">抵达指引</span>
+        </button>
+        <button type="button" onclick="showToast(&#39;会议通知链接已复制，可发送给与会成员&#39;)" class="group flex flex-col items-center justify-center gap-2 px-2 text-[#D7DCE6] transition hover:text-[#EFECE6]">
+          <span class="flex size-9 items-center justify-center rounded-full border border-[#D4B475]/30 bg-[#0A111D] transition group-hover:border-[#D4B475]/65">
+            <svg aria-hidden="true" class="size-3.5 text-[#D4B475]" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><circle cx="18" cy="5" r="2.5"></circle><circle cx="6" cy="12" r="2.5"></circle><circle cx="18" cy="19" r="2.5"></circle><path d="m8.3 10.8 7.4-4.6M8.3 13.2l7.4 4.6"></path></svg>
+          </span>
+          <span class="font-serif-sc text-[11px] tracking-[0.16em]">转发通知</span>
+        </button>
+      </div>
+
+      <button type="button" onclick="openRsvp()" class="relative mt-7 flex h-13 w-full items-center justify-center gap-3 border border-[#D4B475]/50 bg-gradient-to-b from-[#1B2D4E] to-[#111D33] py-3.5 text-[#EFECE6] shadow-[inset_0_1px_0_rgba(212,180,117,0.22),0_12px_28px_rgba(0,0,0,0.45)] transition hover:from-[#22375E] hover:to-[#162540]">
+        <span class="pointer-events-none absolute inset-1 border border-[#D4B475]/20"></span>
+        <span class="h-px w-5 bg-[#D4B475]/65"></span>
+        <span class="font-serif-sc text-[13px] font-medium tracking-[0.24em]">确认出席并登记席位</span>
+        <span class="h-px w-5 bg-[#D4B475]/65"></span>
+      </button>
+    </section>
+
+    <footer class="border-t border-[#D4B475]/10 bg-[#060A11] px-6 py-9 text-center text-[#EFECE6]">
+      <img src="../assets/brand-wordmark.png" alt="星火铸梦" class="mx-auto h-7 w-auto object-contain opacity-95">
+      <p class="font-serif-sc mt-2 text-[11px] tracking-[0.3em] text-[#D4B475]">闭门议事</p>
+    </footer>
+  </main>
+
+  <div id="modal" class="fixed inset-0 z-50 hidden items-end justify-center bg-black/75 backdrop-blur-sm">
+    <div class="w-full max-w-[430px] border-t border-[#D4B475]/28 bg-[#0D1626] p-6 text-[#EFECE6]">
+      <div class="flex items-center justify-between border-b border-[#D4B475]/15 pb-3">
+        <h4 id="modalTitle" class="font-serif-sc text-[16px] tracking-[0.14em]"></h4>
+        <button type="button" onclick="closeModal()" class="text-[12px] tracking-[0.14em] text-[#A8B4C8] hover:text-white">关闭</button>
+      </div>
+      <div id="modalBody" class="pt-4"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="pointer-events-none fixed bottom-7 left-1/2 z-50 -translate-x-1/2 translate-y-4 border border-[#D4B475]/40 bg-[#0D1626]/95 px-4 py-2 text-[11px] tracking-[0.14em] text-[#EFECE6] opacity-0 transition duration-200"></div>
+
+  <script>
+    let toastTimer;
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.remove('opacity-0', 'translate-y-4');
+      el.classList.add('opacity-100', 'translate-y-0');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        el.classList.add('opacity-0', 'translate-y-4');
+        el.classList.remove('opacity-100', 'translate-y-0');
+      }, 2400);
+    }
+
+    function openRsvp() {
+      document.getElementById('modalTitle').textContent = '参会回执登记';
+      document.getElementById('modalBody').innerHTML = `
+        <form onsubmit="submitRsvp(event)" class="space-y-3 text-[12px]">
+          <div class="grid grid-cols-2 gap-2.5">
+            <div><label class="block text-[#A8B4C8] mb-1">参会人姓名</label><input type="text" required placeholder="如：张衡" class="w-full border border-[#D4B475]/25 bg-[#070C14] px-3 py-2 text-[#EFECE6] outline-none focus:border-[#D4B475]" /></div>
+            <div><label class="block text-[#A8B4C8] mb-1">车牌号（泊车用）</label><input type="text" placeholder="选填" class="w-full border border-[#D4B475]/25 bg-[#070C14] px-3 py-2 text-[#EFECE6] outline-none focus:border-[#D4B475]" /></div>
+          </div>
+          <div><label class="block text-[#A8B4C8] mb-1">饮品偏好 / 备注</label><input type="text" placeholder="如：黑咖啡、无糖热茶" class="w-full border border-[#D4B475]/25 bg-[#070C14] px-3 py-2 text-[#EFECE6] outline-none focus:border-[#D4B475]" /></div>
+          <button type="submit" class="mt-2 h-11 w-full border border-[#D4B475]/50 bg-gradient-to-b from-[#1B2D4E] to-[#111D33] font-serif-sc text-[13px] tracking-[0.2em] text-[#EFECE6] hover:from-[#22375E] hover:to-[#162540]">提交参会回执</button>
+        </form>`;
+      document.getElementById('modal').classList.remove('hidden');
+      document.getElementById('modal').classList.add('flex');
+    }
+
+    function submitRsvp(e) {
+      e.preventDefault();
+      closeModal();
+      showToast('参会回执已登记，会前资料将发送至您的邮箱');
+    }
+
+    function showInfo(type) {
+      const t = document.getElementById('modalTitle');
+      const b = document.getElementById('modalBody');
+      if (type === 'contact') {
+        t.textContent = '会务协调专线';
+        b.innerHTML = '<div class="space-y-1.5 text-[13px] leading-[1.9] text-[#D7DCE6]"><p>会务统筹：陈默（星火铸梦）</p><p>专线电话：138-0013-0922</p><p class="text-[12px] text-[#A8B4C8]">如需提前测试投屏或寄送纸质材料，请致电协调。</p></div>';
+      } else {
+        t.textContent = '星宴轩 · 会议地点指引';
+        b.innerHTML = '<div class="space-y-1.5 text-[13px] leading-[1.9] text-[#D7DCE6]"><p>地址：星火铸梦 · 星宴轩主厅</p><p>时间：2026年9月25日（周五）09:30</p><p class="text-[12px] text-[#A8B4C8]">建议 09:10 抵达，礼宾将引导泊车并核验入场。</p></div>';
+      }
+      document.getElementById('modal').classList.remove('hidden');
+      document.getElementById('modal').classList.add('flex');
+    }
+
+    function closeModal() {
+      document.getElementById('modal').classList.add('hidden');
+      document.getElementById('modal').classList.remove('flex');
+    }
+  </script>
+
+
+</body></html>

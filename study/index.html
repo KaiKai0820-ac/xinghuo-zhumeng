@@ -1,0 +1,276 @@
+<!DOCTYPE html><html lang="zh-CN"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>星火铸梦 · 研学共读</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&amp;family=Ma+Shan+Zheng&amp;family=Noto+Sans+SC:wght@300;400;500;600&amp;family=Noto+Serif+SC:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: "Noto Sans SC", -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: #21120B;
+      color: #F4E6D4;
+    }
+    .font-serif-sc { font-family: "Noto Serif SC", serif; }
+    .font-editorial { font-family: "Cormorant Garamond", "Noto Serif SC", serif; }
+    .font-calligraphy { font-family: "Ma Shan Zheng", "Noto Serif SC", serif; }
+    .suede-hero {
+      background:
+        radial-gradient(ellipse 95% 75% at 72% 42%, rgba(164, 114, 72, 0.48) 0%, rgba(108, 69, 41, 0.28) 44%, transparent 72%),
+        linear-gradient(135deg, #6E492F 0%, #4A2D1B 38%, #2E1A10 74%, #22120B 100%);
+    }
+    .suede-mid {
+      background:
+        radial-gradient(ellipse 90% 55% at 50% 10%, rgba(145, 98, 62, 0.36) 0%, transparent 65%),
+        linear-gradient(180deg, #321D12 0%, #4A2E1D 46%, #2B180F 100%);
+    }
+    .suede-deep {
+      background: linear-gradient(180deg, #2B180F 0%, #21120B 100%);
+    }
+    .suede-grain {
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.065'/%3E%3C/svg%3E");
+    }
+    .fade-hairline {
+      height: 1px;
+      background: linear-gradient(90deg, transparent 0%, rgba(244, 230, 212, 0.55) 50%, transparent 100%);
+    }
+  </style>
+</head>
+<body class="min-h-[884px] bg-[#21120B] antialiased selection:bg-[#6E492F] selection:text-[#F4E6D4]" data-stitch-vh="min-h-[884px]===min-h-screen">
+  <main class="mx-auto min-h-[884px] w-full max-w-[430px] overflow-hidden bg-[#26150C] shadow-[0_32px_120px_rgba(0,0,0,0.85)]" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- 顶栏 -->
+    <header class="sticky top-0 z-40 flex h-14 items-center justify-between border-b border-[#F4E6D4]/12 bg-[#2B180F]/88 px-5 backdrop-blur-md">
+      <a href="#top" class="inline-flex items-center gap-2.5 text-[#F4E6D4] transition hover:text-white">
+        <img src="../assets/brand-mark.png" alt="星火铸梦徽标" class="size-6 shrink-0 object-contain brightness-[1.18] contrast-[1.08]">
+        <span class="font-serif-sc text-[13px] font-medium tracking-[0.24em]">星火铸梦</span>
+      </a>
+      <button type="button" onclick="openStudyEnroll()" class="inline-flex h-8 items-center gap-1.5 border border-[#F4E6D4]/30 bg-[#3E2517]/80 px-3.5 text-[11px] tracking-[0.2em] text-[#F4E6D4] transition hover:border-[#F4E6D4]/65 hover:bg-[#523220]">
+        <span>席位报名</span>
+      </button>
+    </header>
+
+    <!-- 1. Hero 暖褐麂皮海报主视觉 -->
+    <section id="top" class="suede-hero relative flex min-h-[560px] flex-col justify-between overflow-hidden px-6 pb-2 pt-7 text-center">
+      <div class="suede-grain pointer-events-none absolute inset-0"></div>
+
+      <!-- 顶部三栏微距抬头 -->
+      <div class="relative z-10 flex items-center justify-between text-[10px] tracking-[0.22em] text-[#E5D2BA]/85">
+        <span>XINGHUO</span>
+        <div class="flex flex-col items-center">
+          <span class="font-calligraphy text-[20px] leading-none tracking-[0.12em] text-[#F4E6D4]">星火研学</span>
+          <span class="font-editorial mt-1 text-[8px] tracking-[0.28em] text-[#D7BEA0]">STUDY SEMINAR</span>
+        </div>
+        <span>ZHUMENG</span>
+      </div>
+
+      <!-- 居中主标题与八角徽章 -->
+      <div class="relative z-10 my-auto py-14">
+        <h1 class="font-editorial text-[34px] font-normal uppercase leading-tight tracking-[0.06em] text-[#F4E6D4]">
+          AUTUMN SEMINAR
+        </h1>
+        <h2 class="font-serif-sc mt-4 text-[30px] font-medium leading-snug tracking-[0.14em] text-[#F4E6D4]">
+          秋季上新 · 格物致知
+        </h2>
+
+        <!-- 八角双行徽章 -->
+        <div class="mx-auto mt-7 inline-flex items-center justify-center">
+          <div class="relative flex h-12 w-12 items-center justify-center">
+            <svg viewBox="0 0 64 64" class="absolute inset-0 h-full w-full text-[#E5D2BA]/80" fill="none" stroke="currentColor" stroke-width="1.4">
+              <polygon points="20,4 44,4 60,20 60,44 44,60 20,60 4,44 4,20"></polygon>
+            </svg>
+            <span class="font-serif-sc text-[11px] leading-[1.25] tracking-[0.16em] text-[#F4E6D4]">格物<br>致知</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 底部半透压边英文大字水印 -->
+      <div class="relative z-10 -mx-6 overflow-hidden pt-2">
+        <p class="font-editorial select-none whitespace-nowrap text-center text-[42px] font-normal leading-none tracking-[0.06em] text-[#F4E6D4]/38">
+          XINGHUOSTUDY
+        </p>
+      </div>
+    </section>
+
+    <!-- 2. 居中诗意导语 & 小班研修席位 -->
+    <section class="suede-mid relative px-6 py-16 text-center text-[#F4E6D4]">
+      <div class="suede-grain pointer-events-none absolute inset-0"></div>
+      <div class="relative z-10">
+        <h2 class="font-serif-sc text-[20px] font-medium tracking-[0.16em] text-[#F4E6D4]">秋季研学共读，全新启幕</h2>
+
+        <div class="fade-hairline mx-auto my-8 w-56"></div>
+
+        <div class="space-y-3 text-[13.5px] font-light leading-[1.9] tracking-[0.14em] text-[#E5D2BA]">
+          <p>经典原典精读 · 真实案例推演</p>
+          <p>导师现场批注 · 个人课题共创</p>
+          <p>2026.09.27 周日 14:00 · 静思堂</p>
+        </div>
+
+        <!-- 课程时段与席位亮点 -->
+        <div class="mt-16">
+          <div class="flex items-center justify-center gap-4">
+            <span class="h-px w-12 bg-[#E5D2BA]/45"></span>
+            <span class="font-serif-sc text-[13px] tracking-[0.24em] text-[#E5D2BA]">· 小班研修 ·</span>
+            <span class="h-px w-12 bg-[#E5D2BA]/45"></span>
+          </div>
+          <p class="font-editorial mt-5 text-[15px] tracking-[0.16em] text-[#D7BEA0]">- 180mins -</p>
+          <h3 class="font-serif-sc mt-2 text-[21px] font-medium tracking-[0.14em] text-[#F4E6D4]">战略定力与长期主义精读</h3>
+
+          <div class="mt-6 flex items-center justify-center gap-2">
+            <span class="text-[12px] tracking-[0.16em] text-[#D7BEA0]">每期</span>
+            <span class="font-editorial text-[50px] font-normal leading-none text-[#F4E6D4]">10</span>
+            <span class="text-[12px] tracking-[0.16em] text-[#D7BEA0]">席</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. 研学随行礼遇（2选1）与无界实景融合 -->
+    <section class="relative overflow-hidden bg-[#2A170E] pt-14 text-center text-[#F4E6D4]">
+      <div class="relative z-10 px-6">
+        <h2 class="font-serif-sc text-[19px] font-normal tracking-[0.16em] text-[#F4E6D4]">研学随行礼遇（2选1）</h2>
+
+        <div class="mt-8 grid grid-cols-[1fr_1px_1fr] items-center gap-2">
+          <div class="px-2">
+            <p class="font-serif-sc text-[15px] tracking-[0.14em] text-[#F4E6D4]">纸质研学手记</p>
+            <p class="font-editorial mt-1 text-[10px] uppercase tracking-[0.18em] text-[#C7AD8E]">STUDY NOTEBOOK</p>
+          </div>
+
+          <div class="mx-auto h-14 w-px bg-gradient-to-b from-transparent via-[#F4E6D4]/45 to-transparent"></div>
+
+          <div class="px-2">
+            <p class="font-serif-sc text-[15px] tracking-[0.14em] text-[#F4E6D4]">导师课题复盘</p>
+            <p class="font-editorial mt-1 text-[10px] uppercase tracking-[0.18em] text-[#C7AD8E]">MENTOR REVIEW</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 暖褐氛围实景图无缝融入 -->
+      <div class="relative -mt-4 h-[380px] w-full overflow-hidden">
+        <img src="../assets/tea-table.jpg" alt="静思堂研学案台" class="h-full w-full object-cover object-center sepia-[0.28] brightness-[0.82] contrast-[1.06]">
+        <div class="absolute inset-0 bg-[linear-gradient(180deg,#2A170E_0%,rgba(42,23,14,0.52)_22%,rgba(42,23,14,0.08)_56%,rgba(33,18,11,0.92)_92%,#21120B_100%)]"></div>
+      </div>
+    </section>
+
+    <!-- 4. 领学人寄语 & 席位预约 -->
+    <section class="suede-deep relative px-6 pb-12 pt-8 text-center text-[#F4E6D4]">
+      <div class="suede-grain pointer-events-none absolute inset-0"></div>
+      <div class="relative z-10">
+        <p class="mx-auto max-w-[330px] text-balance text-[13.5px] font-light leading-[2.05] tracking-[0.08em] text-[#E5D2BA]">
+          读书贵在有疑、贵在同行。愿这半日的共读与切磋，帮大家把零散的经验收拢成清晰的判断框架。
+        </p>
+
+        <div class="mt-7 flex items-center justify-center gap-4">
+          <div class="flex items-baseline gap-2">
+            <span class="font-calligraphy text-[26px] leading-none tracking-[0.12em] text-[#F4E6D4]">陈默</span>
+            <span class="font-serif-sc text-[11px] tracking-[0.2em] text-[#D7BEA0]">领学</span>
+          </div>
+          <img src="../assets/host-seal.png" alt="星火印章" class="h-12 w-12 shrink-0 rounded-sm object-cover brightness-[0.9] contrast-[1.15] mix-blend-lighten">
+        </div>
+
+        <div class="mt-9 grid grid-cols-3 divide-x divide-[#F4E6D4]/15 border-y border-[#F4E6D4]/18 py-4">
+          <button type="button" onclick="showInfo(&#39;material&#39;)" class="group flex flex-col items-center justify-center gap-2 px-2 text-[#E5D2BA] transition hover:text-[#F4E6D4]">
+            <span class="flex size-9 items-center justify-center rounded-full border border-[#F4E6D4]/28 bg-[#361E12] transition group-hover:border-[#F4E6D4]/60">
+              <svg aria-hidden="true" class="size-3.5 text-[#E5D2BA]" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+            </span>
+            <span class="font-serif-sc text-[11px] tracking-[0.16em]">预习资料</span>
+          </button>
+          <button type="button" onclick="showInfo(&#39;location&#39;)" class="group flex flex-col items-center justify-center gap-2 px-2 text-[#E5D2BA] transition hover:text-[#F4E6D4]">
+            <span class="flex size-9 items-center justify-center rounded-full border border-[#F4E6D4]/28 bg-[#361E12] transition group-hover:border-[#F4E6D4]/60">
+              <svg aria-hidden="true" class="size-3.5 text-[#E5D2BA]" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6-5.686-6-10a6 6 0 1 1 12 0c0 4.314-6 10-6 10Z"></path><circle cx="12" cy="11" r="2"></circle></svg>
+            </span>
+            <span class="font-serif-sc text-[11px] tracking-[0.16em]">静思堂位置</span>
+          </button>
+          <button type="button" onclick="showToast(&#39;研学共读链接已复制，可邀学友同修&#39;)" class="group flex flex-col items-center justify-center gap-2 px-2 text-[#E5D2BA] transition hover:text-[#F4E6D4]">
+            <span class="flex size-9 items-center justify-center rounded-full border border-[#F4E6D4]/28 bg-[#361E12] transition group-hover:border-[#F4E6D4]/60">
+              <svg aria-hidden="true" class="size-3.5 text-[#E5D2BA]" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><circle cx="18" cy="5" r="2.5"></circle><circle cx="6" cy="12" r="2.5"></circle><circle cx="18" cy="19" r="2.5"></circle><path d="m8.3 10.8 7.4-4.6M8.3 13.2l7.4 4.6"></path></svg>
+            </span>
+            <span class="font-serif-sc text-[11px] tracking-[0.16em]">邀学友同修</span>
+          </button>
+        </div>
+
+        <button type="button" onclick="openStudyEnroll()" class="relative mt-7 flex h-13 w-full items-center justify-center gap-3 border border-[#E5D2BA]/45 bg-gradient-to-b from-[#6A452B] to-[#4A2E1C] py-3.5 text-[#F4E6D4] shadow-[inset_0_1px_0_rgba(244,230,212,0.28),0_12px_28px_rgba(0,0,0,0.45)] transition hover:from-[#7A5134] hover:to-[#563622]">
+          <span class="pointer-events-none absolute inset-1 border border-[#F4E6D4]/18"></span>
+          <span class="h-px w-5 bg-[#E5D2BA]/65"></span>
+          <span class="font-serif-sc text-[13px] font-medium tracking-[0.24em]">报名本次研学席位</span>
+          <span class="h-px w-5 bg-[#E5D2BA]/65"></span>
+        </button>
+      </div>
+    </section>
+
+    <footer class="border-t border-[#F4E6D4]/10 bg-[#1B0E08] px-6 py-9 text-center text-[#F4E6D4]">
+      <img src="../assets/brand-wordmark.png" alt="星火铸梦" class="mx-auto h-7 w-auto object-contain opacity-95">
+      <p class="font-serif-sc mt-2 text-[11px] tracking-[0.3em] text-[#D7BEA0]">研学共读</p>
+    </footer>
+  </main>
+
+  <div id="modal" class="fixed inset-0 z-50 hidden items-end justify-center bg-black/75 backdrop-blur-sm">
+    <div class="w-full max-w-[430px] border-t border-[#F4E6D4]/25 bg-[#2B180F] p-6 text-[#F4E6D4]">
+      <div class="flex items-center justify-between border-b border-[#F4E6D4]/12 pb-3">
+        <h4 id="modalTitle" class="font-serif-sc text-[16px] tracking-[0.14em]"></h4>
+        <button type="button" onclick="closeModal()" class="text-[12px] tracking-[0.14em] text-[#C7AD8E] hover:text-white">关闭</button>
+      </div>
+      <div id="modalBody" class="pt-4"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="pointer-events-none fixed bottom-7 left-1/2 z-50 -translate-x-1/2 translate-y-4 border border-[#F4E6D4]/35 bg-[#2B180F]/95 px-4 py-2 text-[11px] tracking-[0.14em] text-[#F4E6D4] opacity-0 transition duration-200"></div>
+
+  <script>
+    let toastTimer;
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.remove('opacity-0', 'translate-y-4');
+      el.classList.add('opacity-100', 'translate-y-0');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        el.classList.add('opacity-0', 'translate-y-4');
+        el.classList.remove('opacity-100', 'translate-y-0');
+      }, 2400);
+    }
+
+    function openStudyEnroll() {
+      document.getElementById('modalTitle').textContent = '报名秋季研学第三讲';
+      document.getElementById('modalBody').innerHTML = `
+        <form onsubmit="submitStudy(event)" class="space-y-3 text-[12px]">
+          <div class="grid grid-cols-2 gap-2.5">
+            <div><label class="block text-[#D7BEA0] mb-1">学员姓名</label><input type="text" required placeholder="如：沈清" class="w-full border border-[#F4E6D4]/20 bg-[#21120B] px-3 py-2 text-[#F4E6D4] outline-none focus:border-[#E5D2BA]" /></div>
+            <div><label class="block text-[#D7BEA0] mb-1">联系电话</label><input type="tel" required placeholder="用于发送电子讲义" class="w-full border border-[#F4E6D4]/20 bg-[#21120B] px-3 py-2 text-[#F4E6D4] outline-none focus:border-[#E5D2BA]" /></div>
+          </div>
+          <div><label class="block text-[#D7BEA0] mb-1">随行礼遇选择</label><select class="w-full border border-[#F4E6D4]/20 bg-[#21120B] px-3 py-2 text-[#F4E6D4] outline-none focus:border-[#E5D2BA]"><option>纸质研学手记（含批注页）</option><option>课后30分钟导师课题复盘</option></select></div>
+          <button type="submit" class="mt-2 h-11 w-full border border-[#E5D2BA]/45 bg-gradient-to-b from-[#6A452B] to-[#4A2E1C] font-serif-sc text-[13px] tracking-[0.2em] text-[#F4E6D4] hover:from-[#7A5134] hover:to-[#563622]">确认报名研学</button>
+        </form>`;
+      document.getElementById('modal').classList.remove('hidden');
+      document.getElementById('modal').classList.add('flex');
+    }
+
+    function submitStudy(e) {
+      e.preventDefault();
+      closeModal();
+      showToast('研学席位已确认，课前导读清单已发送');
+    }
+
+    function showInfo(type) {
+      const t = document.getElementById('modalTitle');
+      const b = document.getElementById('modalBody');
+      if (type === 'material') {
+        t.textContent = '课前预习导读';
+        b.innerHTML = '<div class="space-y-1.5 text-[13px] leading-[1.9] text-[#E5D2BA]"><p>1. 必读篇目：《基业长青》第三、四章</p><p>2. 思考题：写下企业近两年最关键的一次取舍</p><p class="text-[12px] text-[#C7AD8E]">报名后教务将发送完整 PDF 案例集。</p></div>';
+      } else {
+        t.textContent = '静思堂 · 教室位置';
+        b.innerHTML = '<div class="space-y-1.5 text-[13px] leading-[1.9] text-[#E5D2BA]"><p>地址：星火铸梦 · 静思堂</p><p>开课时间：2026年9月27日（周日）14:00</p><p class="text-[12px] text-[#C7AD8E]">建议提前 15 分钟到场签到领取研学手记。</p></div>';
+      }
+      document.getElementById('modal').classList.remove('hidden');
+      document.getElementById('modal').classList.add('flex');
+    }
+
+    function closeModal() {
+      document.getElementById('modal').classList.add('hidden');
+      document.getElementById('modal').classList.remove('flex');
+    }
+  </script>
+
+
+</body></html>

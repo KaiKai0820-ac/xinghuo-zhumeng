@@ -1,0 +1,336 @@
+<!DOCTYPE html><html lang="zh-CN"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>星火铸梦 · 茶社雅约</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Ma+Shan+Zheng&amp;family=Noto+Sans+SC:wght@400;500;600&amp;family=Noto+Serif+SC:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+  <style>
+    html, body {
+      font-family: "Noto Serif SC", "Noto Sans SC", serif;
+      background-color: #1A0B09;
+      color: #FDF3DF;
+    }
+    .crimson-scroll {
+      background-color: #36130F;
+      background-image:
+        radial-gradient(circle at 50% 8%, rgba(212, 175, 106, 0.14), transparent 42%),
+        radial-gradient(circle at 80% 48%, rgba(168, 43, 32, 0.24), transparent 50%),
+        radial-gradient(circle at 18% 82%, rgba(212, 175, 106, 0.08), transparent 45%),
+        linear-gradient(180deg, #471712 0%, #33110D 48%, #260C09 100%);
+    }
+    .rosewood-plaque {
+      background:
+        radial-gradient(circle at 80% 15%, rgba(230, 198, 135, 0.14), transparent 45%),
+        linear-gradient(160deg, #24100D 0%, #190A08 55%, #120706 100%);
+      box-shadow:
+        inset 0 1px 0 rgba(235, 210, 158, 0.28),
+        0 20px 44px rgba(0, 0, 0, 0.45);
+    }
+    .seal-stamp {
+      position: relative;
+      background:
+        radial-gradient(circle at 30% 25%, rgba(255, 220, 190, 0.14), transparent 55%),
+        linear-gradient(145deg, #B92B20 0%, #961D14 60%, #7F160E 100%);
+      border: 1.5px solid rgba(253, 243, 223, 0.72);
+      outline: 1px solid rgba(185, 43, 32, 0.85);
+      border-radius: 3px;
+      box-shadow:
+        inset 0 0 0 1.5px rgba(127, 22, 14, 0.65),
+        inset 0 0 0 2.5px rgba(253, 243, 223, 0.25),
+        0 4px 10px rgba(0, 0, 0, 0.38);
+      font-family: "Ma Shan Zheng", "Noto Serif SC", serif;
+    }
+    .gold-cta {
+      background: linear-gradient(135deg, #D9B46F 0%, #B88B42 55%, #C9A057 100%);
+      box-shadow: inset 0 1px 0 rgba(255, 244, 214, 0.5), 0 12px 26px rgba(0, 0, 0, 0.42);
+    }
+    .vertical-rl { writing-mode: vertical-rl; text-orientation: upright; }
+    .font-calligraphy { font-family: "Ma Shan Zheng", "Noto Serif SC", serif; }
+  </style>
+</head>
+<body class="min-h-[884px] bg-[#1A0B09] antialiased selection:bg-[#D9B46F] selection:text-[#24100D]" data-stitch-vh="min-h-[884px]===min-h-screen">
+  <main class="min-h-[884px] bg-[#1A0B09]" data-stitch-vh="min-h-[884px]===min-h-screen">
+    <div class="crimson-scroll relative mx-auto min-h-[884px] w-full max-w-[430px] overflow-hidden pb-10 shadow-[0_28px_100px_rgba(0,0,0,0.75)]" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+      <!-- 外层赤金双线书框 -->
+      <div class="pointer-events-none absolute inset-2.5 border border-[#D4AF6A]/35"></div>
+      <div class="pointer-events-none absolute inset-3.5 border border-[#D4AF6A]/20"></div>
+
+      <!-- 顶部泥金远山云纹装饰 -->
+      <svg aria-hidden="true" viewBox="0 0 430 150" class="pointer-events-none absolute inset-x-0 top-0 w-full opacity-20">
+        <path d="M0,115 Q85,60 165,100 T315,80 T430,105 L430,0 L0,0 Z" fill="#D4AF6A" opacity="0.35"></path>
+        <path d="M0,135 Q115,85 225,120 T430,90 L430,0 L0,0 Z" fill="#D4AF6A" opacity="0.2"></path>
+      </svg>
+
+      <!-- 顶栏 -->
+      <header class="relative z-30 flex h-16 items-center justify-between px-7 pt-2">
+        <a href="#top" class="inline-flex items-center gap-2 text-[#FDF3DF]">
+          <img src="../assets/brand-mark.png" alt="星火铸梦" class="size-6 shrink-0 object-contain brightness-[1.15]">
+          <span class="text-[13px] font-semibold tracking-[0.22em]">星火铸梦</span>
+        </a>
+        <button type="button" onclick="openBooking()" class="seal-stamp inline-flex items-center gap-1.5 rounded-[2px] px-3.5 py-1 text-[11px] font-medium tracking-[0.18em] text-[#FDF3DF] transition hover:brightness-110">
+          <span>约茶</span>
+        </button>
+      </header>
+
+      <!-- 1. 月洞门中式首屏 -->
+      <section id="top" class="relative z-10 px-7 pt-4 text-center">
+        <div class="mx-auto inline-flex items-center gap-2.5 border-y border-[#D4AF6A]/55 px-4 py-1 text-[10.5px] tracking-[0.28em] text-[#E6C687]">
+          <span class="size-1.5 rotate-45 bg-[#D4AF6A]"></span>
+          <span>星火茶社 · 清和雅约</span>
+          <span class="size-1.5 rotate-45 bg-[#D4AF6A]"></span>
+        </div>
+
+        <div class="relative mt-5 flex items-center justify-center">
+          <p class="vertical-rl mr-3 text-[11px] tracking-[0.32em] text-[#E6C687]/85">
+            水沸松风起
+          </p>
+
+          <!-- 月洞门鎏金画框 -->
+          <div class="relative size-[236px] shrink-0 rounded-full border-2 border-[#D4AF6A]/80 bg-[#24100D] p-2 shadow-[0_18px_42px_rgba(0,0,0,0.45)]">
+            <div class="h-full w-full overflow-hidden rounded-full border border-[#D4AF6A]/40">
+              <img src="../assets/tea-room.jpg" alt="清和茶室" class="h-full w-full object-cover object-center contrast-[1.06] saturate-[1.08]">
+            </div>
+            <span class="seal-stamp vertical-rl absolute -bottom-1 left-4 px-1.5 py-2 text-[10px] font-semibold tracking-[0.2em] text-[#FDF3DF]">
+              清和
+            </span>
+          </div>
+
+          <p class="vertical-rl ml-3 text-[11px] tracking-[0.32em] text-[#E6C687]/85">
+            茶香竹影长
+          </p>
+        </div>
+
+        <h1 class="font-calligraphy mt-6 text-[44px] leading-none tracking-[0.18em] text-[#FDF3DF]">
+          一瓯<span class="text-[#E6C687]">清欢</span>
+        </h1>
+        <p class="mt-2.5 text-[12.5px] leading-[1.85] tracking-[0.14em] text-[#E8D5B7]">
+          偷得浮生半日闲 · 专人司茶 · 手冲三巡
+        </p>
+      </section>
+
+      <!-- 中式祥云分隔线 -->
+      <div class="relative my-6 flex items-center justify-center px-7">
+        <span class="h-px flex-1 bg-gradient-to-r from-transparent to-[#D4AF6A]/60"></span>
+        <svg aria-hidden="true" viewBox="0 0 60 16" class="mx-3 h-4 w-14 text-[#E6C687]">
+          <path d="M5,8 Q15,2 30,8 T55,8" fill="none" stroke="#D4AF6A" stroke-width="1.2"></path>
+          <polygon points="30,3 35,8 30,13 25,8" fill="currentColor"></polygon>
+        </svg>
+        <span class="h-px flex-1 bg-gradient-to-l from-transparent to-[#D4AF6A]/60"></span>
+      </div>
+
+      <!-- 2. 紫檀鎏金约茶铭牌 -->
+      <section class="relative px-7">
+        <div class="rosewood-plaque relative border border-[#D4AF6A]/60 p-5 text-[#FDF3DF]">
+          <span class="pointer-events-none absolute left-1.5 top-1.5 size-3 border-l-2 border-t-2 border-[#E6C687]/80"></span>
+          <span class="pointer-events-none absolute right-1.5 top-1.5 size-3 border-r-2 border-t-2 border-[#E6C687]/80"></span>
+          <span class="pointer-events-none absolute bottom-1.5 left-1.5 size-3 border-b-2 border-l-2 border-[#E6C687]/80"></span>
+          <span class="pointer-events-none absolute bottom-1.5 right-1.5 size-3 border-b-2 border-r-2 border-[#E6C687]/80"></span>
+
+          <div class="grid grid-cols-[1fr_auto_1fr] items-center gap-3 border-b border-[#D4AF6A]/25 pb-4 text-center">
+            <div>
+              <p class="text-[10px] tracking-[0.22em] text-[#E6C687]">每日可约</p>
+              <p class="mt-1.5 text-[28px] font-light tracking-tight text-[#FDF3DF]">14:30</p>
+              <p class="mt-1 text-[10px] tracking-[0.14em] text-[#D7C2A3]">午后 · 晚间 19:30</p>
+            </div>
+            <div class="flex flex-col items-center gap-1.5">
+              <span class="h-5 w-px bg-[#D4AF6A]/40"></span>
+              <span class="size-1.5 rotate-45 bg-[#C8382B]"></span>
+              <span class="h-5 w-px bg-[#D4AF6A]/40"></span>
+            </div>
+            <div>
+              <p class="text-[10px] tracking-[0.22em] text-[#E6C687]">雅席规制</p>
+              <p class="mt-1.5 text-[28px] font-light text-[#FDF3DF]">2–6 <span class="text-[12px] text-[#E6C687]">位</span></p>
+              <p class="mt-1 text-[10px] tracking-[0.14em] text-[#D7C2A3]">120 分钟 · 独立包厢</p>
+            </div>
+          </div>
+
+          <div class="flex items-center justify-between pt-4">
+            <div>
+              <p class="text-[10px] tracking-[0.2em] text-[#E6C687]">雅集所在</p>
+              <h3 class="font-calligraphy mt-1 text-[28px] leading-none tracking-[0.18em] text-[#FDF3DF]">清和茶室</h3>
+              <p class="mt-1.5 text-[10.5px] tracking-[0.1em] text-[#D7C2A3]">含手冲三巡茶品 · 时令手工茶果</p>
+            </div>
+            <button type="button" onclick="openBooking()" class="seal-stamp shrink-0 rounded-[2px] px-4 py-2.5 text-[12px] font-medium tracking-[0.22em] text-[#FDF3DF] transition hover:brightness-110">
+              定席
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. 茶室境遇（左右分栏实景） -->
+      <section class="mt-8 px-7">
+        <div class="grid min-h-[380px] grid-cols-[42%_58%] overflow-hidden border border-[#D4AF6A]/45 bg-[#24100D] text-[#FDF3DF] shadow-[0_18px_40px_rgba(0,0,0,0.4)]">
+          <div class="relative overflow-hidden">
+            <img src="../assets/venue-sign.jpg" alt="清和茶室墙面标识" class="h-full w-full object-cover object-center brightness-[0.88] contrast-[1.06]">
+            <div class="absolute inset-0 bg-gradient-to-r from-transparent via-transparent to-[#24100D]/92"></div>
+          </div>
+          <div class="flex flex-col justify-between px-5 py-7">
+            <div>
+              <span class="block h-px w-7 bg-[#D4AF6A]/75"></span>
+              <p class="mt-5 text-[10px] tracking-[0.28em] text-[#E6C687]">
+                THE TEA HOUSE
+              </p>
+              <h2 class="font-calligraphy mt-2 text-[28px] leading-none tracking-[0.14em] text-[#FDF3DF]">
+                清和茶室
+              </h2>
+              <p class="mt-4 text-[12px] font-light leading-[1.95] tracking-[0.04em] text-[#D7C2A3]">
+                素壁竹影相映，老枞岩韵生香。空间以深色石材、暖铜光影与东方茶器相衬，静谧而不沉闷，专人手冲三巡名茶。
+              </p>
+            </div>
+            <div class="border-t border-[#D4AF6A]/25 pt-3.5">
+              <p class="text-[9px] tracking-[0.24em] text-[#E6C687]/90">
+                ONE POT · ONE AFTERNOON
+              </p>
+              <p class="mt-1 text-[11px] tracking-[0.14em] text-[#D7C2A3]">
+                一壶清茶，只待知音之人
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. 拱门花窗 · 茶室境象 -->
+      <section class="mt-8 px-7">
+        <div class="flex items-end justify-between border-b border-[#D4AF6A]/35 pb-2.5">
+          <div class="flex items-center gap-2">
+            <span class="seal-stamp px-1.5 py-0.5 text-[10px] text-[#FDF3DF]">境</span>
+            <h2 class="font-calligraphy text-[26px] leading-none tracking-[0.16em] text-[#FDF3DF]">竹影清叙</h2>
+          </div>
+          <span class="text-[11px] tracking-[0.16em] text-[#E6C687]">一席一境</span>
+        </div>
+
+        <div class="mt-4 grid grid-cols-2 gap-3.5">
+          <figure class="overflow-hidden rounded-t-full border border-[#D4AF6A]/55 bg-[#24100D] p-1.5 shadow-md">
+            <div class="h-44 overflow-hidden rounded-t-full">
+              <img src="../assets/tea-table.jpg" alt="素壁长案" class="h-full w-full object-cover">
+            </div>
+            <figcaption class="py-2 text-center text-[12px] font-medium tracking-[0.18em] text-[#E6C687]">素壁长案</figcaption>
+          </figure>
+          <figure class="overflow-hidden rounded-t-full border border-[#D4AF6A]/55 bg-[#24100D] p-1.5 shadow-md">
+            <div class="h-44 overflow-hidden rounded-t-full">
+              <img src="../assets/bamboo-entry.jpg" alt="竹影迎客" class="h-full w-full object-cover">
+            </div>
+            <figcaption class="py-2 text-center text-[12px] font-medium tracking-[0.18em] text-[#E6C687]">竹影迎客</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- 5. 紫檀手书与印章落款 -->
+      <section class="mt-8 px-7">
+        <div class="rosewood-plaque relative border border-[#D4AF6A]/55 p-5">
+          <div class="flex items-center justify-between border-b border-[#D4AF6A]/25 pb-2.5">
+            <span class="text-[10.5px] tracking-[0.24em] text-[#E6C687]">茶主手书</span>
+            <span class="text-[10.5px] tracking-[0.2em] text-[#D7C2A3]">谨启</span>
+          </div>
+          <p class="mt-4 text-justify text-[13px] leading-[2] tracking-[0.06em] text-[#F2E3C9]">
+            忙里偷闲不易，若想寻一处安静说话、慢慢喝茶的地方，清和茶室常为您留着一壶好水、三巡新茶。
+          </p>
+          <div class="mt-5 flex items-end justify-between border-t border-[#D4AF6A]/25 pt-4">
+            <div>
+              <p class="text-[10px] tracking-[0.2em] text-[#D7C2A3]">星火铸梦</p>
+              <p class="font-calligraphy mt-1 text-[28px] leading-none text-[#FDF3DF]">陈默 <span class="font-serif text-[12px] tracking-[0.2em] text-[#E6C687]">候茶</span></p>
+            </div>
+            <img src="../assets/host-seal.png" alt="星火印章" class="size-16 shrink-0 rounded-[3px] object-cover brightness-[1.05] contrast-[1.15] mix-blend-lighten">
+          </div>
+        </div>
+
+        <div class="mt-5 grid grid-cols-3 divide-x divide-[#D4AF6A]/25 border-y border-[#D4AF6A]/35 py-3 text-center text-[11px] tracking-[0.16em] text-[#E8D5B7]">
+          <button type="button" onclick="showInfo(&#39;contact&#39;)" class="hover:text-[#E6C687]">联系茶主</button>
+          <button type="button" onclick="showInfo(&#39;location&#39;)" class="hover:text-[#E6C687]">茶室地址</button>
+          <button type="button" onclick="showToast(&#39;茶社雅约链接已复制，可邀好友同往&#39;)" class="hover:text-[#E6C687]">邀友同饮</button>
+        </div>
+
+        <button type="button" onclick="openBooking()" class="gold-cta mt-5 flex h-12 w-full items-center justify-center gap-3 text-[13.5px] font-semibold tracking-[0.24em] text-[#24100D] transition hover:brightness-105">
+          <span class="h-px w-5 bg-[#24100D]/55"></span>
+          <span>预约清和茶席</span>
+          <span class="h-px w-5 bg-[#24100D]/55"></span>
+        </button>
+
+        <footer class="mt-7 text-center">
+          <img src="../assets/brand-wordmark.png" alt="星火铸梦" class="mx-auto h-6 w-auto object-contain opacity-95">
+          <p class="mt-2 text-[10.5px] tracking-[0.28em] text-[#E6C687]">清和茶室 · 茶社雅约</p>
+        </footer>
+      </section>
+    </div>
+  </main>
+
+  <!-- 弹窗 -->
+  <div id="modal" class="fixed inset-0 z-50 hidden items-end justify-center bg-black/75 backdrop-blur-sm">
+    <div class="w-full max-w-[430px] border-t-2 border-[#D4AF6A] bg-[#24100D] p-6 text-[#FDF3DF]">
+      <div class="flex items-center justify-between border-b border-[#D4AF6A]/25 pb-3">
+        <h4 id="modalTitle" class="text-[16px] font-semibold tracking-[0.14em]"></h4>
+        <button type="button" onclick="closeModal()" class="text-[12px] tracking-[0.14em] text-[#D7C2A3] hover:text-white">关闭</button>
+      </div>
+      <div id="modalBody" class="pt-4"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="pointer-events-none fixed bottom-7 left-1/2 z-50 -translate-x-1/2 translate-y-4 border border-[#D4AF6A]/65 bg-[#24100D] px-4 py-2 text-[11px] tracking-[0.14em] text-[#FDF3DF] opacity-0 transition duration-200"></div>
+
+  <script>
+    let toastTimer;
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.remove('opacity-0', 'translate-y-4');
+      el.classList.add('opacity-100', 'translate-y-0');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        el.classList.add('opacity-0', 'translate-y-4');
+        el.classList.remove('opacity-100', 'translate-y-0');
+      }, 2400);
+    }
+
+    function openBooking() {
+      document.getElementById('modalTitle').textContent = '预约清和茶席';
+      document.getElementById('modalBody').innerHTML = `
+        <form onsubmit="submitBooking(event)" class="space-y-3.5 text-[12px]">
+          <div>
+            <label class="block text-[#E6C687] tracking-[0.14em] mb-1.5">选择时段</label>
+            <div class="grid grid-cols-2 gap-2">
+              <label class="flex items-center justify-center border border-[#D4AF6A]/55 bg-[#36130F] py-2 cursor-pointer"><input type="radio" name="slot" value="午后 14:30" checked class="mr-1.5 accent-[#D4AF6A]">午后 14:30</label>
+              <label class="flex items-center justify-center border border-[#D4AF6A]/25 bg-[#190A08] py-2 cursor-pointer"><input type="radio" name="slot" value="晚间 19:30" class="mr-1.5 accent-[#D4AF6A]">晚间 19:30</label>
+            </div>
+          </div>
+          <div class="grid grid-cols-2 gap-2.5">
+            <div><label class="block text-[#D7C2A3] mb-1">预约人数</label><input type="number" min="2" max="6" value="3" class="w-full border border-[#D4AF6A]/35 bg-[#190A08] px-3 py-2 text-[#FDF3DF] outline-none focus:border-[#D4AF6A]" /></div>
+            <div><label class="block text-[#D7C2A3] mb-1">贵宾姓氏</label><input type="text" required placeholder="如：林先生" class="w-full border border-[#D4AF6A]/35 bg-[#190A08] px-3 py-2 text-[#FDF3DF] outline-none focus:border-[#D4AF6A]" /></div>
+          </div>
+          <div><label class="block text-[#D7C2A3] mb-1">联系电话</label><input type="tel" required placeholder="用于发送茶室门禁与泊车指引" class="w-full border border-[#D4AF6A]/35 bg-[#190A08] px-3 py-2 text-[#FDF3DF] outline-none focus:border-[#D4AF6A]" /></div>
+          <button type="submit" class="gold-cta mt-2 h-11 w-full text-[13px] font-semibold tracking-[0.2em] text-[#24100D]">确认预约茶席</button>
+        </form>`;
+      document.getElementById('modal').classList.remove('hidden');
+      document.getElementById('modal').classList.add('flex');
+    }
+
+    function submitBooking(e) {
+      e.preventDefault();
+      closeModal();
+      showToast('茶席预约已提交，茶主稍后与您确认');
+    }
+
+    function showInfo(type) {
+      const t = document.getElementById('modalTitle');
+      const b = document.getElementById('modalBody');
+      if (type === 'contact') {
+        t.textContent = '联系茶室主理人';
+        b.innerHTML = '<div class="space-y-1.5 text-[13px] leading-[1.9] text-[#F2E3C9]"><p>主理人：陈默（星火铸梦）</p><p>礼宾专线：138-0013-0922</p><p class="text-[12px] text-[#D7C2A3]">如需定制茶单或调整到店时间，欢迎随时致电。</p></div>';
+      } else {
+        t.textContent = '清和茶室 · 位置指引';
+        b.innerHTML = '<div class="space-y-1.5 text-[13px] leading-[1.9] text-[#F2E3C9]"><p>地址：星火铸梦 · 清和茶室</p><p>开放时段：每日 10:00 – 22:00（预约制）</p><p class="text-[12px] text-[#D7C2A3]">抵店前 15 分钟联系礼宾，专人迎候并引导泊车。</p></div>';
+      }
+      document.getElementById('modal').classList.remove('hidden');
+      document.getElementById('modal').classList.add('flex');
+    }
+
+    function closeModal() {
+      document.getElementById('modal').classList.add('hidden');
+      document.getElementById('modal').classList.remove('flex');
+    }
+  </script>
+
+
+</body></html>
